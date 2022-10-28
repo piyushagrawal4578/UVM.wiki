@@ -17,16 +17,17 @@ The processing is done without randomization.  Essentially, an `uvm_do without t
 
              uvm_send(SEQ_OR_ITEM)
 
-* **2. `uvm_send_pri:** 
+**2. `uvm_send_pri:** 
      
-It is the same as `uvm_send but additionally. priority is also considered    
+It is the same as `uvm_send but additionally, priority is also considered    
 This is the same as `uvm_send except that the sequence item or sequence is executed with the priority specified in the argument.    
 
 **Syntax:**    
             `uvm_send_pri(SEQ_OR_ITEM, PRIORITY)
 
-**3. `uvm_rand_send:**    
-This is the same as `uvm_rand_send except that the given constraint block is applied to the item or sequence in a randomize with statement before execution.It directly sends a randomized seq/item without creating it. So, make sure the seq/item is created first.
+**3. `uvm_rand_send:**   
+ 
+This is the same as `uvm_rand_send except that the given constraint block is applied to the item or sequence in a randomize with a statement before execution. It directly sends a randomized seq/item without creating it. So, make sure the seq/item is created first.
 
 **Syntax:**    
       
@@ -40,14 +41,14 @@ This is the same as `uvm_rand_send_pri except that the given constraint block is
              `uvm_rand_send_pri(SEQ_OR_ITEM, PRIORITY)
 
 **5. `uvm_rand_send_with:**      
-  This is the same as `uvm_rand_send except that the given constraint block is applied to the item or sequence in a randomize with a statement before execution.It directly sends a randomized seq/item with constraints but without creating it. So, make sure seq/item is created first
+  This is the same as `uvm_rand_send except that the given constraint block is applied to the item or sequence in a randomize with a statement before execution. It directly sends a randomized seq/item with constraints but without creating it. So, make sure the seq/item is created first
 
 **Syntax:**
 
               `uvm_rand_send_with(SEQ_OR_ITEM, CONSTRAINTS)
 
 **6. `uvm_rand_send_pri_with:**      
-This is the same as `uvm_rand_send_pri except that the given constraint block is applied to the item or sequence in a randomize with statement before execution.  It is a combination of `uvm_rand_send_with and `uvm_send_pri.
+This is the same as `uvm_rand_send_pri except that the given constraint block is applied to the item or sequence in a randomize with the statement before execution.  It is a combination of `uvm_rand_send_with and `uvm_send_pri.
 
 **Syntax:**
                `uvm_rand_send_pri_with(SEQ_OR_ITEM, PRIORITY, CONSTRAINTS)
