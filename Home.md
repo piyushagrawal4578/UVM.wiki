@@ -57,3 +57,43 @@ This is the same as `uvm_rand_send_pri except that the given constraint block is
 **Syntax:**  
      
            `uvm_rand_send_pri_with(SEQ_OR_ITEM, PRIORITY, CONSTRAINTS)
+
+
+
+
+
+**Code Snippet:**
+
+                        class sequence1 extends uvm_sequence#(transaction);
+                       `uvm_object_utils(sequence1)
+
+                        function new(input string name="sequence1");
+                        super.new(name);
+                        endfunction
+                        transaction trans1;
+                        transaction trans2;
+                        //transaction trans3;
+
+                         virtual task body();
+                         `uvm_create(trans1)   // create the trans1 object
+
+                         `uvm_info("Trans1","Trans1 is created",UVM_NONE);
+                         void'(trans1.randomize());
+                         `uvm_info("Trans1","Trans1 is randomize",UVM_NONE);
+                         `uvm_send(trans1) // sending the trans1
+                         trans1.print();
+                         `uvm_info("Trans1", "Create , Randomization and send all done for trans1 ",UVM_NONE);
+
+                         `uvm_create(trans2)
+                         `uvm_info("Trans2","Trans2 is created",UVM_NONE)
+                         `uvm_rand_send(trans2)   // Randomization and send of data in one step
+                         `uvm_info("Trans","Trans2 is randomize and the send data",UVM_NONE)
+                         trans2.print();
+                         `uvm_info("Trans2","using with ",UVM_NONE)
+                         `uvm_rand_send_with(trans2,{trans2.a==2;
+                          trans2.b==4;})    // using inline constraint
+                          trans2.print();
+                         `uvm_info("Trans2","Create , randomization and send is done for trans2",UVM_NONE)
+
+                         endtask
+                         endclass
