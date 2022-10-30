@@ -100,4 +100,7 @@ This is the same as `uvm_rand_send_pri except that the given constraint block is
 **Output Snap:**
 
 
+![tt drawio](https://user-images.githubusercontent.com/110447788/198865943-7be18a14-71fe-40d2-8c35-c452e2e3cb81.png)
+
+
 
