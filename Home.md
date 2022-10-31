@@ -99,7 +99,10 @@ This is the same as `uvm_rand_send_pri except that the given constraint block is
 
 **Explanation:** 
 
-Here, we are creating a sequence class "sequence1" by extending the uvm_sequence class which is already present in the object class. Using `uvm_object_utils we are registering our "sequence1" class. Then, create the constructor [function new()]for the class "sequence1"
+Here, we are creating a sequence class "sequence1" by extending the uvm_sequence class which is already present in the object class. Using `uvm_object_utils we are registering our "sequence1" class. Then, create the constructor [function new()]for the class "sequence1".    
+Here, we are declaring a task in which we create the trans1 object and randomize it and after this, we are sending the trans1, So create, randomization, and send all are done for "trans1" .    
+Here, we created the trans2 object and we are doing randomization and send of data in one step with the help of `uvm_rand_send.     
+For the object trans2, we are using " `uvm_rand_send_with" . by using this randomization, sending of data and using of inline constraint are done in one step.
 
 **Output Snap:**
 
