@@ -97,6 +97,10 @@ This is the same as `uvm_rand_send_pri except that the given constraint block is
                          endtask
                          endclass
 
+**Explanation:** 
+
+Here, we are creating a sequence class "sequence1" by extending the uvm_sequence class which is already present in the object class. Using `uvm_object_utils we are registering our "sequence1" class. Then, create the constructor [function new()]for the class "sequence1"
+
 **Output Snap:**
 
 
