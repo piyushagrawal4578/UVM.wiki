@@ -109,5 +109,6 @@ For the object trans2, we are using " uvm_rand_send_with" . by using this random
 
 ![tt drawio](https://user-images.githubusercontent.com/110447788/198865943-7be18a14-71fe-40d2-8c35-c452e2e3cb81.png)
 
-
-
+In the above output, we are displaying trans1 and trans2. In the trans1 first we are creating the trans1 object after that we are randomizing the trans1 individually and after successful randomization, we are sending the data with the help of `uvm_send.     
+For the trans2 object, we are doing randomization and sending of data in one step with the help of uvm_rand_send.   
+Again for the trans2 object, we are doing randomization,  sending data with the inline constraint in one step with the help of uvm_rand_send_with
